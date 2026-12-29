@@ -1,5 +1,7 @@
 # Criteo Uplift: AI for Advertising Profit Optimization
 
+**Case study:** [precisionmechanism.dev/projects/ab-testing-uplift](https://precisionmechanism.dev/projects/ab-testing-uplift)
+
 [![Live Demo](https://img.shields.io/badge/Demo-Live_Dashboard-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://frontend-blond-zeta-3p7cbxlssm.vercel.app/)
 [![API Status](https://img.shields.io/badge/API-Render_Live-10B981?style=for-the-badge&logo=render&logoColor=white)](https://a-b-testing-569o.onrender.com/health)
 
